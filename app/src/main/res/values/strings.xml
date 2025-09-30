@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ListView Demo</string>
+
+    <string name="placeholder_dash">—</string>
+    <string name="content_desc_item_image">صورة العنصر</string>
+    <string name="sample_item_name">اسم العنصر</string>
+
+    <!-- زر الإضافة -->
+    <string name="btn_add_item">➕ إضافة عنصر</string>
+    <string name="hint_item_name">اسم العنصر</string>
+    <string name="dialog_title_add">إضافة عنصر جديد</string>
+    <string name="add">إضافة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="name_required">الاسم مطلوب</string>
+
+    <!-- حوار الحذف -->
+    <string name="dialog_title_delete">تأكيد الحذف</string>
+    <string name="dialog_msg_delete">هل أنت متأكد من حذف "%1$s"؟</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="toast_deleted">تم الحذف</string>
+</resources>
